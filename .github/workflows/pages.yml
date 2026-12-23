@@ -1,0 +1,62 @@
+name: Publish recap and refresh Sogni stats
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Refresh public numbers and retain historical days
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          from refresh_stats import OUT, refresh
+          saved = json.loads(OUT.read_text())
+          try:
+              with urllib.request.urlopen("https://natalieart.github.io/sogni-2026-recap/stats.json", timeout=15) as response:
+                  previous = json.load(response)
+              for section in ("network", "burn"):
+                  if previous[section]["asOf"] > saved[section]["asOf"]:
+                      saved[section] = previous[section]
+              OUT.write_text(json.dumps(saved))
+          except (OSError, ValueError, KeyError, TypeError) as error:
+              print("Using checked-in history", error)
+          refresh()
+          latest = json.loads(OUT.read_text())
+          for section in ("network", "burn"):
+              if latest[section]["asOf"] == saved[section]["asOf"]:
+                  print("::warning::Using last verified " + section + " figures")
+          PY
+          mkdir site
+          cp -R index.html responsive.css recap.js stats.json assets site/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
