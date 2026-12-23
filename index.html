@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sogni 2026: The Year Sogni Got Unlimited</title>
+<meta name="description" content="Sogni's 2026 in review: 204M creations, Sogni Unlimited, Sogni Chat and the agentic era, MiniMax H3, HappyWan, Sogni Worlds, and SOGNI buy & burn.">
+<meta name="theme-color" content="#030303">
+<link rel="canonical" href="https://natalieart.github.io/sogni-2026-recap/">
+<meta property="og:url" content="https://natalieart.github.io/sogni-2026-recap/">
+<meta property="og:site_name" content="Sogni">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sogni 2026 · A Year of Unlimited">
+<meta property="og:description" content="Twelve months of new creative tools, community milestones and 204 million creations on the Supernet.">
+<meta property="og:image" content="https://natalieart.github.io/sogni-2026-recap/assets/year-in-review.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sogni 2026 Year in Review — A Year of Unlimited">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sogni 2026 · A Year of Unlimited">
+<meta name="twitter:description" content="From 150 million to 204 million creations on the Supernet. Explore the year in twelve chapters.">
+<meta name="twitter:image" content="https://natalieart.github.io/sogni-2026-recap/assets/year-in-review.jpg">
+<meta name="twitter:image:alt" content="Sogni 2026 Year in Review — A Year of Unlimited">
+<link rel="icon" type="image/png" sizes="96x96" href="assets/recap-icon.png">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#030303; --panel:#0b0c0b; --line:#1a1e1b; --line2:#27302a;
+  --text:#f3f6f4; --muted:#8d9791; --dim:#929e97;
+  --green:#00FF9D;
+  --pink:#ff3df2; --violet:#8b5cff; --blue:#28a8ff; --yellow:#ffe14a; --orange:#ff7a1a;
+  --spectrum:linear-gradient(90deg,#ffe14a,#ff7a1a,#ff3df2,#8b5cff,#28a8ff,#00FF9D);
+  --mono:'Space Mono',ui-monospace,Menlo,monospace;
+  --sans:'Satoshi',system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.g{color:var(--green)}
+.spec{background:var(--spectrum);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(3,3,3,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:26px}
+.brand span{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:.08em;border-left:1px solid var(--line2);padding-left:12px}
+nav ul{display:flex;gap:24px;list-style:none;margin-left:auto;font-size:14px;color:var(--muted)}
+nav ul a{text-decoration:none;transition:color .2s}
+nav ul a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#001a0f;font-weight:700;font-size:15px;padding:12px 20px;border-radius:12px;text-decoration:none;transition:transform .2s,box-shadow .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px);box-shadow:0 0 30px rgba(0,255,157,.45)}
+.btn.ghost{background:rgba(255,255,255,.04);color:var(--text);border:1px solid var(--line2)}
+.btn.ghost:hover{border-color:var(--green);box-shadow:none}
+@media(max-width:960px){nav ul{display:none}nav .btn{margin-left:auto}}
+
+/* hero with image wall */
+.hero{position:relative;min-height:100vh;padding:92px 0 36px;display:flex;align-items:center;overflow:hidden}
+.wall{position:absolute;inset:-10% -5%;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;transform:rotate(-8deg) scale(1.15);opacity:.55}
+.col{display:flex;flex-direction:column;gap:14px;animation:up 70s linear infinite}
+.col:nth-child(even){animation-name:down;animation-duration:80s}
+.col img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+@keyframes up{to{transform:translateY(-50%)}}
+@keyframes down{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 60% 55% at 50% 50%,rgba(3,3,3,.92) 0%,rgba(3,3,3,.75) 45%,rgba(3,3,3,.35) 80%),linear-gradient(180deg,rgba(3,3,3,.6),transparent 25%,transparent 70%,var(--bg))}
+.hero .wrap{position:relative;z-index:2;text-align:center}
+.pill{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--green);border:1px solid rgba(0,255,157,.35);background:rgba(0,0,0,.5);padding:7px 14px;border-radius:99px}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+.hero h1{font-size:clamp(46px,min(7.4vw,13.5vh),118px);line-height:.92;font-weight:900;letter-spacing:-.04em;margin:18px 0 16px;text-shadow:0 10px 60px rgba(0,0,0,.8)}
+.hero h1 b{display:block;font-weight:900}
+.hero p.lead{font-size:clamp(16px,1.6vw,19px);color:#c4ccc7;max-width:780px;margin:0 auto}
+.counter{margin:22px auto 8px;display:inline-flex;gap:5px;font-family:var(--mono);font-size:clamp(24px,min(3.6vw,6vh),44px);font-weight:700;color:var(--green)}
+.counter span{background:rgba(4,18,11,.85);border:1px solid #14301f;border-radius:8px;padding:2px 9px;min-width:1.15ch;text-align:center;text-shadow:0 0 18px rgba(0,255,157,.55)}
+.counter span.sep{background:none;border:none;padding:0 1px;min-width:0}
+.counter-label{font-family:var(--mono);font-size:12px;letter-spacing:.22em;color:var(--muted)}
+.hero .wrap{width:100%}
+@media(max-width:600px){.counter{font-size:19px;gap:3px}.counter span{padding:2px 4px;border-radius:6px}.counter-label{font-size:10px;letter-spacing:.16em}}
+.hero .ctas{display:flex;justify-content:center;gap:12px;margin-top:22px;flex-wrap:wrap}
+
+/* sections */
+section{padding:120px 0;position:relative}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);border:1px solid rgba(0,255,157,.3);background:rgba(0,255,157,.05);padding:6px 12px;border-radius:99px;margin-bottom:22px}
+h2{font-size:clamp(38px,5.6vw,72px);line-height:1;font-weight:900;letter-spacing:-.035em;margin-bottom:20px}
+.sub{color:var(--muted);font-size:19px;max-width:680px}
+.head{margin-bottom:60px}
+.head.c{text-align:center}.head.c .sub{margin:0 auto}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* live now */
+.live{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.lc{position:relative;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--line);background:var(--panel);isolation:isolate;transition:border-color .3s}
+.lc:hover{border-color:rgba(0,255,157,.4)}
+.lc img,.lc video{display:block;width:100%;aspect-ratio:4/5;height:auto;object-fit:cover;position:relative;z-index:0;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+
+.lc::after{display:none}
+.lc div{position:relative;z-index:1;flex:1;padding:20px 22px 24px;background:var(--panel);border-top:1px solid var(--line)}
+.lc small{font-family:var(--mono);font-size:11px;color:var(--green);letter-spacing:.12em}
+.lc h3{font-size:24px;font-weight:900;line-height:1.1;margin:6px 0 6px}
+.lc p{font-size:14px;color:#c0c8c3}
+@media(max-width:960px){.live{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.live{grid-template-columns:1fr}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:30px 24px;text-align:center;transition:border-color .3s}
+.stat:hover{border-color:rgba(0,255,157,.4)}
+.stat .n{font-family:var(--mono);font-weight:700;font-size:clamp(30px,3.5vw,46px);line-height:1;color:var(--green);text-shadow:0 0 24px rgba(0,255,157,.4);letter-spacing:-.02em}
+.stat .l{margin-top:14px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#cfd6d2}
+.stat .s{margin-top:6px;color:var(--dim);font-size:13px;line-height:1.4}
+@media(max-width:960px){.stats{grid-template-columns:repeat(2,1fr)}}
+.asof{margin-top:18px;font-family:var(--mono);font-size:11px;color:var(--dim);text-align:center}
+
+/* ===== TIMELINE (2025-style) ===== */
+#timeline .tl{position:relative;margin-top:20px}
+.tl .rail{position:absolute;left:50%;top:0;bottom:0;width:2px;transform:translateX(-50%);background:var(--line)}
+.tl .rail i{position:absolute;left:0;top:0;width:100%;height:0;background:linear-gradient(180deg,var(--green),#28a8ff 50%,#ff3df2);box-shadow:0 0 14px rgba(0,255,157,.6)}
+.tm{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-bottom:90px}
+.tm .dot{position:absolute;left:50%;top:60px;width:16px;height:16px;border-radius:50%;transform:translateX(-50%);background:var(--bg);border:2px solid var(--line2);z-index:2;transition:all .4s}
+.tm.in .dot{background:var(--green);border-color:var(--green);box-shadow:0 0 0 6px rgba(0,255,157,.15),0 0 20px var(--green)}
+.tm .side{position:sticky;top:120px;align-self:start;padding-top:40px}
+.tm:nth-child(odd) .card{grid-column:1;grid-row:1}
+.tm:nth-child(odd) .side{grid-column:2;grid-row:1;text-align:left}
+.tm:nth-child(even) .card{grid-column:2;grid-row:1}
+.tm:nth-child(even) .side{grid-column:1;grid-row:1;text-align:right}
+.side .mm{font-size:clamp(54px,7vw,96px);font-weight:900;letter-spacing:-.045em;line-height:1.05;color:transparent;-webkit-text-stroke:1px #2c3530;transition:all .6s}
+.tm.in .side .mm{color:var(--text);-webkit-text-stroke:0}
+.side .yy{font-family:var(--mono);color:var(--green);font-size:14px;margin-top:18px;letter-spacing:.1em}
+.card{border:1px solid var(--cb,#1f3a2b);border-radius:22px;overflow:hidden;background:linear-gradient(160deg,var(--cg,rgba(0,255,157,.07)),rgba(10,12,11,.95) 45%);box-shadow:0 30px 80px -40px var(--cs,rgba(0,255,157,.35))}
+.media{position:relative;margin:14px 14px 0;border-radius:8px;overflow:hidden;background:#0a0a0a}
+.media img,.media video{display:block;width:100%;height:auto}
+.media.fix img{height:100%;object-fit:cover}
+
+.media .cap{position:absolute;left:12px;bottom:12px;font-family:var(--mono);font-size:11px;background:rgba(0,0,0,.7);backdrop-filter:blur(8px);padding:5px 10px;border-radius:8px;color:#cfd6d2}
+.snd{position:absolute;right:12px;bottom:12px;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.6);color:#fff;cursor:pointer;font-size:15px;display:grid;place-items:center}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 14px 0}
+.thumbs img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;opacity:.9;transition:opacity .3s}
+.thumbs img:hover{opacity:1}
+.cb{padding:22px 26px 26px}
+.cb .top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cb .mo{font-family:var(--mono);color:var(--green);font-size:14px}
+.cb .yr{font-family:var(--mono);color:var(--muted);font-size:14px}
+.badge{font-size:12px;font-weight:700;padding:3px 10px;border-radius:7px;background:var(--bb,#2a2410);color:var(--bt,#ffe14a)}
+.cb h3{font-size:30px;font-weight:900;letter-spacing:-.02em;line-height:1.1;margin:10px 0 16px}
+.cb ul{list-style:none;display:grid;gap:12px}
+.cb li{display:grid;grid-template-columns:22px 1fr;gap:10px}
+.cb li svg{margin-top:3px}
+.cb li b{font-weight:700;font-size:15.5px}
+.cb li b a{text-decoration:none;border-bottom:1px dashed rgba(255,255,255,.25)}
+.cb li b a:hover{color:var(--green);border-color:var(--green)}
+.cb li span{display:block;color:var(--muted);font-size:14.5px;line-height:1.45}
+.cb .lede{color:#cfd6d2;font-size:16px;line-height:1.45;margin:-6px 0 18px}
+.also{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.also small{width:100%;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:2px}
+.also span{font-size:12.5px;color:var(--muted);border:1px solid rgba(255,255,255,.08);border-radius:7px;padding:4px 9px}
+.moments{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.mo-c{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:26px 24px;text-decoration:none;display:block;transition:border-color .3s,transform .3s}
+.mo-c:hover{border-color:rgba(0,255,157,.4);transform:translateY(-2px)}
+.mo-c .d{font-family:var(--mono);font-size:13px;color:var(--green);letter-spacing:.08em}
+.mo-c .i{font-family:var(--mono);font-size:12px;color:var(--dim);float:right}
+.mo-c h4{font-size:22px;font-weight:900;letter-spacing:-.02em;line-height:1.15;margin:12px 0 8px}
+.mo-c p{color:var(--muted);font-size:14.5px;line-height:1.45}
+@media(max-width:960px){.moments{grid-template-columns:1fr 1fr}}@media(max-width:600px){.moments{grid-template-columns:1fr}}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.06)}
+.chip{background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.06);border-radius:10px;padding:8px 12px;font-size:13px;color:var(--muted)}
+.chip b{font-family:var(--mono);color:var(--green);font-size:17px;margin-right:6px}
+@media(max-width:900px){
+  .tl .rail{left:18px}
+  .tm{grid-template-columns:1fr;gap:0;padding-left:44px;margin-bottom:60px}
+  .tm .dot{left:18px;top:8px}
+  .tm .side{position:static;text-align:left!important;padding:0 0 14px;grid-column:1!important;grid-row:1!important}
+  .tm .card{grid-column:1!important;grid-row:2!important}
+  .side .mm{font-size:46px;color:var(--text);-webkit-text-stroke:0}
+}
+
+/* burn */
+#burn{background:radial-gradient(900px 500px at 85% 10%,rgba(255,122,26,.12),transparent 60%),radial-gradient(800px 500px at 0% 100%,rgba(255,61,242,.08),transparent 60%)}
+.burn-grid{display:grid;grid-template-columns:1fr 1.35fr;gap:24px;align-items:stretch}
+.burn-card{border:1px solid #3a2414;background:linear-gradient(180deg,#140b05,#0a0705);border-radius:22px;padding:34px}
+.burn-big{font-family:var(--mono);font-size:clamp(40px,5vw,62px);font-weight:700;line-height:1;background:linear-gradient(90deg,#ffe14a,#ff7a1a,#ff3df2);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(255,122,26,.35))}
+.burn-card .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:#b58a6a;text-transform:uppercase;margin-bottom:10px}
+.burn-kv{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.burn-kv b{display:block;font-family:var(--mono);font-size:22px;color:#ffd2a8}
+.burn-kv span{font-size:13px;color:#a08a7a}
+.burn-steps{margin-top:28px;display:grid;gap:12px}
+.burn-steps div{display:flex;gap:14px;font-size:15px;color:#d8c8bc}
+.burn-steps em{font-style:normal;font-family:var(--mono);color:var(--orange);font-size:13px;padding-top:2px}
+.chart-card{border:1px solid var(--line);background:var(--panel);border-radius:22px;padding:28px;display:flex;flex-direction:column;position:relative}
+.chart-card h4{font-size:18px;font-weight:700}
+.chart-card .cs{font-size:13px;color:var(--muted)}
+#chart{width:100%;flex:1;min-height:280px;margin-top:18px}
+.tip{position:absolute;pointer-events:none;background:#140b06;border:1px solid #4a2c18;padding:8px 12px;border-radius:10px;font-size:13px;font-family:var(--mono);opacity:0;transition:opacity .15s;white-space:nowrap;color:#ffd2a8}
+.supply{margin-top:24px}
+.supply .bar{height:10px;border-radius:99px;background:#1a1410;overflow:hidden;position:relative}
+.supply .bar i{position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,#ffe14a,#ff7a1a,#ff3df2);border-radius:99px;transition:width 2s cubic-bezier(.2,.7,.2,1);min-width:6px}
+.supply .meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:#a08a7a;font-family:var(--mono);margin-top:8px}
+.note{margin-top:16px;font-size:12px;color:var(--dim)}
+@media(max-width:960px){.burn-grid{grid-template-columns:1fr}}
+
+/* IRL gallery */
+.irl{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:260px 260px;gap:14px}
+.irl figure{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.irl figure:first-child{grid-row:span 2}
+.irl img,.irl video{width:100%;height:100%;object-fit:cover}
+.irl figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.9))}
+.irl figcaption b{display:block;font-family:var(--mono);font-size:26px;color:var(--pink);line-height:1}
+.irl figcaption span{font-size:13px;color:#d0d6d2}
+@media(max-width:900px){.irl{grid-template-columns:1fr 1fr;grid-template-rows:auto}.irl figure{aspect-ratio:1}.irl figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}}
+
+/* promises */
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pr{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:22px}
+.pr .q{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.pr .p{color:var(--muted);font-size:14px;margin-top:6px;text-decoration:line-through;text-decoration-color:rgba(0,255,157,.5)}
+.pr .d{margin-top:12px;font-weight:700;font-size:16px;display:flex;gap:10px}
+.pr .d i{flex:none;width:22px;height:22px;border-radius:50%;background:var(--green);color:#001a0f;font-style:normal;font-size:13px;display:grid;place-items:center;font-weight:900;margin-top:1px}
+@media(max-width:960px){.score{grid-template-columns:1fr}}
+
+/* marquee */
+.marquee{overflow:hidden;padding:10px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq{display:flex;gap:12px;width:max-content;animation:mq 60s linear infinite}
+.mq.rev{animation-direction:reverse;animation-duration:72s;margin-top:12px}
+.mq span{font-family:var(--mono);font-size:15px;padding:10px 18px;border:1px solid var(--line2);border-radius:99px;white-space:nowrap;color:#cfd6d2;background:var(--panel)}
+.mq span.p{border-color:rgba(139,92,255,.5);color:#d9ccff}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* outro */
+.outro{position:relative;text-align:center;padding:180px 0 150px;overflow:hidden}
+.outro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42}
+.outro::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 52%,rgba(3,3,3,.7),rgba(3,3,3,.35) 80%),linear-gradient(180deg,var(--bg),rgba(3,3,3,.3) 24%,rgba(3,3,3,.3) 76%,var(--bg));z-index:1}
+.outro h2,.outro .sub{text-shadow:0 4px 30px rgba(0,0,0,.85)}
+.evt,.cb li span.evt{display:inline-block;line-height:1.4;font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--pink);border:1px solid rgba(255,61,242,.45);background:rgba(255,61,242,.08);border-radius:999px;padding:2px 7px;margin-right:8px;vertical-align:2px}
+.outro .btn.ghost{background:rgba(3,3,3,.4)}
+.outro .sub{color:#e8eee9}
+.outro .wrap{position:relative;z-index:2}
+.outro .one-line{max-width:none;white-space:nowrap}
+@media(max-width:820px){.outro .one-line{white-space:normal}}
+.outro h2{font-size:clamp(46px,8vw,116px)}
+.outro .ctas{display:flex;justify-content:center;gap:12px;margin-top:36px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--dim);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:var(--muted)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.pr .program-update{
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;
+  margin-top:16px;padding-top:14px;border-top:1px solid var(--line2);
+  font-size:15px;font-weight:700;color:#e3eae6
+}
+ .program-update span{
+  display:inline-flex;align-items:center;gap:9px;white-space:nowrap;
+  padding:5px 11px;border:1px solid #ff8a2b47;border-radius:99px;
+  background:#ff7a1a0e;color:#ffb77a;font:12px/1.4 var(--mono)
+}
+ .program-update span > b{
+  display:block;flex:none;width:8px;height:8px;border-radius:50%;background:#ff932e;
+  box-shadow:0 0 0 3px #ff84151a,0 0 10px #ff7a1aaa;
+  animation:program-glow 2.8s ease-in-out infinite
+}
+@keyframes program-glow{
+  50%{box-shadow:0 0 0 3px #ff84152b,0 0 14px #ff7a1a}
+}
+@media(max-width:360px){
+  .pr .program-update{font-size:14px}
+  .program-update span{font-size:11px;padding:5px 8px;gap:7px}
+}
+@media(prefers-reduced-motion:reduce){.program-update span > b{animation:none}}
+#ambassador{scroll-margin-top:16vh}
+</style>
+<link rel="stylesheet" href="responsive.css?v=20261223-3">
+<noscript><style>.reveal{opacity:1;transform:none}.wall,.menu,.months,#day-slider,#chart{display:none}</style></noscript>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="https://cdn.prod.website-files.com/6630875599550e7ce589dac0/697b966754bb0ef2347b6490_logoSogni_parentBrand_DarkMode_White.svg" alt="Sogni"><span>2026 YEAR IN REVIEW</span></a>
+    <button class="menu" type="button" aria-controls="sections" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+    <ul id="sections">
+      <li><a href="#live">Live</a></li>
+      <li><a href="#stats">Stats</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#burn">Buy &amp; Burn</a></li>
+      <li><a href="#irl">IRL</a></li>
+      <li><a href="#promises">Roadmap</a></li>
+    </ul>
+    <a class="btn" href="https://app.sogni.ai/" target="_blank" rel="noopener">Start Creating</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wall" id="wall" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="pill"><i></i>2026 Year in Review</span>
+    <h1>A Year of<b class="spec">Unlimited.</b></h1>
+    <p class="lead">From 150 million to <span id="million">204</span> million creations. From image tools to agents, 45-second films and worlds you can walk through. Here's how Sogni spent 2026.</p>
+    <div class="counter" id="counter" role="img" aria-label="204,199,471 creations powered">204,199,471</div>
+    <div class="counter-label">CREATIONS POWERED ON THE SUPERNET</div>
+    <a class="source" href="https://www.sogni.ai/leaderboard#staking" target="_blank" rel="noopener">Leaderboard · <span class="net-time">23 Dec 2026, 09:41 UTC</span> ↗</a>
+    <div class="ctas">
+      <a class="btn" href="#timeline">Explore the Journey</a>
+      <a class="btn ghost" href="https://2025.sogni.ai/" target="_blank" rel="noopener">2025 in Review →</a>
+    </div>
+  </div>
+</header>
+
+<!-- LIVE NOW -->
+<section id="live">
+  <div class="wrap">
+    <div class="head c reveal">
+      <span class="kicker">Live now</span>
+      <h2>Built in 2026.<br><span class="g">Yours today.</span></h2>
+      <p class="sub">Try the apps and tools we launched this year.</p>
+    </div>
+    <div class="live">
+      <a class="lc reveal" href="https://app.sogni.ai/" target="_blank" rel="noopener"><video muted loop playsinline preload="none" data-auto data-poster="assets/unlimited-card-poster.jpg" src="assets/unlimited-card.mp4"></video><div><small>FROM $20 / MONTH</small><h3>Sogni Unlimited</h3><p>Open models and SuperApps. New card subscribers can try it free for 3 days.</p></div></a>
+      <a class="lc reveal" href="https://www.sogni.ai/agent" target="_blank" rel="noopener"><video muted loop playsinline preload="none" data-auto data-poster="assets/agent-hero.jpg" src="assets/agent-hero.mp4"></video><div><small>CHAT · SKILL · MCP</small><h3>Sogni Chat &amp; Agent</h3><p>Describe it in plain English at chat.sogni.ai, or plug it into Claude Code, Codex or any assistant.</p></div></a>
+      <a class="lc reveal" href="https://worlds.sogni.ai/" target="_blank" rel="noopener"><video muted loop playsinline preload="none" data-auto data-poster="assets/worlds-card.jpg" src="assets/worlds-card.mp4"></video><div><small>PLAY FREE</small><h3>Sogni Worlds</h3><p>Click-through films you play. Try Sogni Meme World from the community.</p></div></a>
+      <a class="lc reveal" href="https://recast.sogni.ai/" target="_blank" rel="noopener"><video muted loop playsinline preload="none" data-auto data-poster="assets/recast-wide.jpg" src="assets/recast-wide.mp4"></video><div><small>BETA</small><h3>Sogni Recast</h3><p>Pick a famous move, add your photo. Same moves, same camera, now with you in it.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="stats" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head c reveal">
+      <span class="kicker">Traction by the numbers</span>
+      <h2>2026 in numbers.</h2>
+      <p class="sub">The Supernet, the apps and the token as the year closes.</p>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><div class="n" id="creations">204M+</div><div class="l">Total creations</div><div class="s"><span id="growth">+54M</span> in 2026</div></div>
+      <div class="stat"><div class="n" data-to="516">516</div><div class="l">Models online</div><div class="s">Live on Fast and Relaxed workers</div></div>
+      <div class="stat"><div class="n" id="users">511K+</div><div class="l">Users</div><div class="s"><span id="signups">511,469</span> on the leaderboard</div></div>
+      <div class="stat"><div class="n" id="gpus">1,330</div><div class="l">Community GPUs</div><div class="s">NVIDIA, Mac and DGX Spark</div></div>
+      <div class="stat"><div class="n" data-to="285">285</div><div class="l">Launches since August</div><div class="s">From the public changelog, 14 Aug to 22 Dec</div></div>
+      <div class="stat"><div class="n" data-to="51" data-suf="%">51%</div><div class="l">Revenue to workers</div><div class="s">Of net Unlimited revenue</div></div>
+      <div class="stat"><div class="n" id="burned">43.2M</div><div class="l">SOGNI burned</div><div class="s">Since 14 Nov</div></div>
+      <div class="stat"><div class="n" data-to="1.09" data-dec="2" data-suf="M">1.09M</div><div class="l">Views, top post</div><div class="s">Product photo → video ad</div></div>
+    </div>
+    <div class="asof"><a href="https://www.sogni.ai/leaderboard#staking" target="_blank" rel="noopener">Supernet ↗</a> · <span class="net-time">23 Dec 2026, 09:41 UTC</span><br><a href="#burn">Burn tracker</a> · <span class="burn-time">23 Dec 2026, 09:40 UTC</span><br>Models, releases and post views as of 22 Dec 2026</div>
+  </div>
+</section>
+
+<!-- MOMENTS -->
+<section id="moments" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head c reveal">
+      <span class="kicker">What mattered most</span>
+      <h2>2026 in eight moments.</h2>
+      <p class="sub">Hundreds of launches. These eight changed what Sogni is.</p>
+    </div>
+    <div class="moments reveal">
+      <a class="mo-c" href="#march"><span class="d">27 MAR</span><span class="i">01</span><h4>Sogni on Android</h4><p>Sogni Create lands on Google Play. iOS, macOS, Android and web are all covered.</p></a>
+      <a class="mo-c" href="#april"><span class="d">APR</span><span class="i">02</span><h4>Sogni Chat</h4><p>chat.sogni.ai: describe what you want and the agent makes it, from images to finished ads.</p></a>
+      <a class="mo-c" href="#july"><span class="d">1 JUL</span><span class="i">03</span><h4>Sogni Unlimited</h4><p>One subscription for open models and SuperApps, starting at $20 a month.</p></a>
+      <a class="mo-c" href="#july"><span class="d">1 JUL</span><span class="i">04</span><h4>Workers share the revenue</h4><p>51% of net subscription revenue goes to the people running the GPUs, paid in USDC.</p></a>
+      <a class="mo-c" href="#august"><span class="d">4 AUG</span><span class="i">05</span><h4>Open video with sound</h4><p>MiniMax H3 live the day after release, then up to 6× faster with FastH3.</p></a>
+      <a class="mo-c" href="#september"><span class="d">10 SEP</span><span class="i">06</span><h4>Sogni Worlds</h4><p>Images become places: click-through worlds you play, built by AI agents and now the community.</p></a>
+      <a class="mo-c" href="#november"><span class="d">JUL → NOV</span><span class="i">07</span><h4>Sogni inside your AI</h4><p>Agent Skill, then MCP: Claude Code, Codex and any assistant can create on the Supernet.</p></a>
+      <a class="mo-c" href="#burn"><span class="d">14 NOV</span><span class="i">08</span><h4>Buy &amp; burn begins</h4><p>Daily buybacks begin on Base. <span id="moment-total">43.2M</span> SOGNI burned so far, including fees.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+  <div class="wrap">
+    <div class="head c reveal">
+      <span class="kicker">The Journey</span>
+      <h2>Twelve months.<br><span class="spec">One very long changelog.</span></h2>
+      <p class="sub">From Season 6 in January to November’s first buybacks and December’s 45-second films.</p>
+    </div>
+    <div class="tl" id="tl"><div class="rail"><i id="railfill"></i></div></div>
+  </div>
+</section>
+
+<!-- BURN -->
+<section id="burn">
+  <div class="wrap">
+    <div class="head c reveal">
+      <span class="kicker" style="color:var(--orange);border-color:rgba(255,122,26,.4);background:rgba(255,122,26,.06)">New since 14 November · SOGNI</span>
+      <h2>Buy. Burn. <span class="spec">Every day.</span></h2>
+      <p class="sub">Sogni buys SOGNI on Aerodrome with USDT. The total burned includes buybacks and a share of network fees on Base.</p>
+    </div>
+    <div class="burn-grid">
+      <div class="burn-card reveal">
+        <div class="lbl">Total SOGNI burned</div>
+        <div class="burn-big" id="burn-total">43,223,129</div>
+        <div class="burn-kv">
+          <div><b id="spent">$125,454.03</b><span>USDT spent on buybacks</span></div>
+          <div><b id="buys">496</b><span>buys · <span id="burn-count">496</span> burns</span></div>
+          <div><b id="avg">$3,177</b><span>per full day on average</span></div>
+          <div><b id="fees">1.04M</b><span>burned from network fees</span></div>
+        </div>
+        <div class="supply">
+          <div class="bar"><i id="supplybar"></i></div>
+          <div class="meta"><span><span id="percent">0.43%</span> burned</span><span>of <span id="initial">10,000,000,000</span></span></div>
+        </div>
+        <div class="burn-steps">
+          <div><em>01</em>A Sogni wallet buys SOGNI on Aerodrome (Base).</div>
+          <div><em>02</em>Each purchase goes to the token's burn function. Supply drops for good.</div>
+          <div><em>03</em>Every buy links to BaseScan, so anyone can verify it.</div>
+        </div>
+      </div>
+      <div class="chart-card reveal">
+        <h4>Daily buy &amp; burn</h4>
+        <div class="cs" id="period">USDT spent · 14 Nov – 23 Dec 2026 (UTC)</div>
+        <svg id="chart" role="img" aria-label="Daily USDT spent on SOGNI buy and burn"></svg>
+        <input id="day-slider" type="range" min="0" max="39" value="39" aria-label="Explore daily buybacks">
+        <output for="day-slider" id="readout"></output>
+        <div style="display:flex;gap:12px;margin-top:16px;flex-wrap:wrap">
+          <a class="btn" style="background:var(--orange);color:#1a0800" href="https://www.sogni.ai/token/burns" target="_blank" rel="noopener">Live Burn Tracker →</a>
+          <a class="btn ghost" href="https://www.sogni.ai/token" target="_blank" rel="noopener">SOGNI token</a>
+        </div>
+        <div class="note"><a href="https://www.sogni.ai/token" target="_blank" rel="noopener">Sogni Token ↗</a> · <span class="burn-time">23 Dec 2026, 09:40 UTC</span>. The latest day is partial. Information only.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IRL -->
+<section id="irl">
+  <div class="wrap">
+    <div class="head c reveal">
+      <span class="kicker" style="color:var(--pink);border-color:rgba(255,61,242,.4);background:rgba(255,61,242,.06)">In real life</span>
+      <h2>Sogni in the room.</h2>
+      <p class="sub">The Photobooth went from side project to one of our best ambassadors: 30+ events and a permanent home.</p>
+    </div>
+    <div class="irl reveal">
+      <figure><video muted loop playsinline preload="none" data-auto data-poster="https://news.sogni.ai/sogni-sync/assets/21/aws-summit-singapore.jpg?v=20260711" src="https://news.sogni.ai/sogni-sync/assets/21/aws-summit-singapore.mp4?v=20260711"></video><figcaption><b>6,000+</b><span>renders in a single day · AWS Summit Singapore</span></figcaption></figure>
+      <figure><img loading="lazy" src="https://news.sogni.ai/sogni-sync/assets/21/superai-booth.jpg?v=20260711" alt="Sogni booth at SuperAI Singapore"><figcaption><b>6,600+</b><span>photos · SuperAI Singapore co-sponsor</span></figcaption></figure>
+      <figure><img loading="lazy" src="https://news.sogni.ai/sogni-sync/assets/21/photobooth-mandala-club.jpg?v=20260711" alt="Sogni Photobooth at Mandala Club"><figcaption><b>Permanent</b><span>Photobooth at Mandala Club, Singapore</span></figcaption></figure>
+      <figure><img loading="lazy" src="https://news.sogni.ai/sogni-sync/assets/21/superai-photobooth.jpg?v=20260711" alt="SuperAI photobooth prints"><figcaption><b>369</b><span>instant prints at SuperAI</span></figcaption></figure>
+      <figure><img loading="lazy" src="assets/irl-covers.jpg?v=2" alt="Photobooth magazine covers"><figcaption><b>30+</b><span>events worldwide to date</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- PROMISES -->
+<section id="promises" style="padding-top:40px">
+  <div class="wrap">
+    <div class="head c reveal">
+      <span class="kicker">2026 progress</span>
+      <h2>From our 2025 roadmap<br><span class="g">to reality.</span></h2>
+      <p class="sub">Selected milestones from the <a href="https://2025.sogni.ai/" target="_blank" rel="noopener">2025 roadmap ↗</a>.</p>
+    </div>
+    <div class="score reveal">
+      <div class="pr"><div class="q">Roadmap · Now</div><div class="p">Monthly subscriptions</div><div class="d"><i>✓</i>Sogni Unlimited from $20/mo on web, iOS, macOS &amp; Android</div></div>
+      <div class="pr"><div class="q">Roadmap · Now</div><div class="p">Next-gen image &amp; video models</div><div class="d"><i>✓</i>MiniMax H3 and Krea 2 on the Supernet, plus HappyWan and Seedance 2.6 via partners</div></div>
+      <div class="pr"><div class="q">Roadmap · Now</div><div class="p">Storyboard to final cut in one place</div><div class="d"><i>✓</i>Clip Mixer, multi-keyframe H3, Video Control, storyboard-to-video</div></div>
+      <div class="pr" id="ambassador"><div class="q">Roadmap · Now</div><div class="p">Revamped Ambassador Program</div><div class="d"><i>✓</i>Subscription renewals count toward Ambassador Points.</div><div class="program-update">Affiliate Program <span><b aria-hidden="true"></b>In progress</span></div></div>
+      <div class="pr"><div class="q">Roadmap · Next</div><div class="p">Sogni Vibe, an AI creative director</div><div class="d"><i>✓</i>Sogni Chat, Creative Assistant and Creative Agent</div></div>
+      <div class="pr"><div class="q">Roadmap · Next</div><div class="p">LLM-powered SDK and SuperApps</div><div class="d"><i>✓</i>Sogni Intelligence API, LLM Worker, Agent Skill, MCP</div></div>
+      <div class="pr"><div class="q">Roadmap · Next</div><div class="p">Native Android &amp; Play Store</div><div class="d"><i>✓</i>Sogni Create on Google Play</div></div>
+      <div class="pr"><div class="q">Roadmap · Soon</div><div class="p">LoRA personalization</div><div class="d"><i>✓</i>Import your own LoRAs</div></div>
+      <div class="pr"><div class="q">Roadmap · Soon</div><div class="p">Academic &amp; ecosystem partnerships</div><div class="d"><i>✓</i>blog.sogni.ai education hub and builder challenges</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MODELS -->
+<section style="padding:40px 0 100px">
+  <div class="wrap head c reveal" style="margin-bottom:36px">
+    <span class="kicker">The lineup</span>
+    <h2>Every model you need. <span class="g">One account.</span></h2>
+    <p class="sub">Open weights on the Supernet, plus premium partner models <span style="color:#d9ccff">in violet</span>.</p>
+  </div>
+  <div class="marquee"><div class="mq" id="mq1"></div><div class="mq rev" id="mq2"></div></div>
+</section>
+
+<section class="outro">
+  <video muted loop playsinline preload="none" data-auto src="assets/outro-girl.mp4"></video>
+  <div class="wrap reveal">
+    <span class="kicker">2027</span>
+    <h2>2026 was unlimited.<br><span class="spec">2027 is yours.</span></h2>
+    <p class="sub one-line" style="margin:0 auto">Open models, creative freedom and a network owned by the people who power it.</p>
+    <div class="ctas">
+      <a class="btn" href="https://app.sogni.ai/" target="_blank" rel="noopener">Start your 3-day trial</a>
+      <a class="btn ghost" href="https://www.sogni.ai/agent" target="_blank" rel="noopener">Get the Creative Agent</a>
+      <a class="btn ghost" href="https://www.sogni.ai/supernet" target="_blank" rel="noopener">Run a GPU Worker</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Sogni · Imagined with ❤️ by we&amp;robot</span>
+    <span><a href="https://www.sogni.ai/changelog" target="_blank" rel="noopener">Changelog</a> · <a href="https://blog.sogni.ai/" target="_blank" rel="noopener">Blog</a> · <a href="https://x.com/Sogni_Protocol" target="_blank" rel="noopener">X</a> · <a href="https://2025.sogni.ai/" target="_blank" rel="noopener">2025 in Review</a></span>
+  </div>
+</footer>
+
+<script>
+const B='https://blog.sogni.ai/blogs/', N='https://news.sogni.ai/sogni-sync/assets/';
+
+/* hero wall */
+const WALL=[N+'19/sogni-time.jpg',N+'20/magazine-covers.jpg?v=20260429',B+'krea-2-identity-edit/assets/banner-poster.jpg',N+'21/krea-2-turbo.jpg?v=20260711','assets/tl/sep-worlds.jpg',B+'seedream-seedance-ai-ads/assets/film-poster.jpg',
+ N+'21/happyhorse-1-1.jpg?v=20260711',B+'realistic-ai-influencer/assets/hero-closeups.jpg',B+'minimax-h3/assets/watchmaker-source.jpg',N+'21/ltx-2-3.jpg?v=20260711','assets/tl/nov-seedream.jpg',B+'sogni-mcp/assets/make-wild-art-poster.jpg',
+ 'assets/agent-hero.jpg',B+'happywan-alibaba-video-generation/assets/hero-longform-45s-poster.jpg',B+'ltx-2-5/assets/peak-first.jpg',N+'21/seedance-2-0.jpg?v=20260711',B+'wan3-rap-video/assets/final-2k-bass-poster.jpg',B+'fasth3-minimax-h3/assets/cat-poster-768x1024.jpg',
+ N+'20/seedance-on-sogni.jpg?v=20260504b',B+'seedream-seedance-ai-ads/assets/campaign-couture.jpg','assets/tl/dec-tile.jpg',B+'happywan-alibaba-video-generation/assets/r2v-studio.jpg','assets/worlds-card.jpg',B+'creative-agent-remotion/assets/final-poster.jpg'];
+const compactWall = matchMedia('(max-width:650px)').matches || navigator.connection?.saveData;
+const columns = compactWall ? 3 : 6;
+const wall = document.getElementById('wall');
+const mobileWall = ['tl26/jan','tl26/oct','tl26/sep','tl26/aug','agent-hero','worlds-card',
+  'tl26/may-storyboard','recast-wide','tl26/nov','tl26/jun-clouds','tl26/dec','irl-covers'].map(name=>'assets/'+name+'.jpg');
+wall.classList.toggle('compact', compactWall);
+wall.innerHTML = Array.from({length:columns}, (_,c)=>{
+  const imgs=(compactWall?mobileWall:WALL).filter((_,i)=>i%columns===c);
+  const h=imgs.map(u=>`<img src="${u}" alt="" decoding="async" loading="${compactWall||c<3?'eager':'lazy'}">`).join('');
+  return `<div class="col">${h}${h}</div>`;
+}).join('');
+
+/* timeline data: media = {img|vid,poster,cap}, thumbs = [] */
+const CHK='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00FF9D" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><path d="M8 12.5l2.6 2.6L16 9.7"/></svg>';
+const TL=[
+ {m:"January",badge:"Season 6",title:"Video, Everywhere",media:{vid:'assets/tl26/jan.mp4',poster:'assets/tl26/jan.jpg',silent:1},
+  lede:"Video with sound arrives across every Sogni app.",also:["Z-Image Turbo","Flux.2","Qwen Image Edit","26 enhancer presets","Etherlink by default"],
+  items:[["LTX-2: cinematic video with sound","Up to 4K with sound, about 5× faster than Wan 2.2."],["Motion Transfer & Sound to Video","Drive any character with a video, or let a song drive the shot."],["Photobooth 96 angles & Sogni 360","Every angle from one selfie, and orbit videos from a single shot."],["Season 6 · 10M SOGNI","New leaderboards for stakers, artists and workers, live on Etherlink."]],
+  chips:[["10M","Season 6 pool"],["96","camera angles"]]},
+ {m:"February",badge:"Milestones",title:"Sound On",media:{img:'assets/tl26/feb-globe-still.jpg',ar:'1312/734'},
+  lede:"Sogni starts making music, and the network goes public on a live map.",also:["LTX-2 in the SuperApps","Client SDK v4"],
+  items:[["Sogni makes music · 17 Feb","Full songs with vocals, 10 seconds to 10 minutes, in 50+ languages."],["globe.sogni.ai · 7 Feb","The Supernet live in 3D: jobs, workers and model usage.","https://globe.sogni.ai"],["AI Songwriter · 27 Feb","Our first LLM-worker integration: prompt in, full song out."],["Character Replace, Change Perspective, Clip Mixer Pro","Swap a character in a video, turn the camera on a photo, and cut it all together."]],
+  chips:[["156M+","Creations"],["87,516","Users"],["1,051","GPUs"]]},
+ {m:"March",badge:"Season 7",title:"Sogni Intelligence",media:{img:'assets/tl26/mar-play.jpg',ar:'16/10'},
+  lede:"The intelligence layer arrives, and Sogni lands on Android.",also:["LTX-2.3","AI Screenwriting","Music Mode in Studio & Pocket 6.0","Season 7 + Ambassador leaderboard"],
+  items:[["Sogni Create for Android · 27 Mar","Sogni on Google Play, now 10,000+ downloads.","https://play.google.com/store/apps/details?id=ai.sogni.app.twa"],["Sogni Intelligence","The AI layer behind every app, SDK and API.","https://docs.sogni.ai/sogni-intelligence/introduction/"],["Creator Program · 10 Mar","15,000 Sparks and 5,000 SOGNI a month for creators."],["Sketch → render, PaintOver, AI Makeover","Draw it rough, paint over it, get a finished picture."]],
+  chips:[["10M","Season 7 pool"],["10K+","Android downloads"]]},
+ {m:"April",badge:"Sogni Chat",title:"Creativity Goes Agentic",media:{img:'assets/tl26/apr-ethcc.jpg',ar:'4/3'},
+  lede:"Sogni Chat opens: you describe it, the agent makes it.",also:["Qwen3.6 on LLM Workers","Magazine covers in Photobooth","Photobooth for Android · 20 Apr","Season 8 · 8M SOGNI"],
+  items:[["Sogni Chat · chat.sogni.ai","A familiar chat where every reply can create: images, video, music and edits, made by Sogni tools.","https://chat.sogni.ai/"],["Creative Assistant in Studio & Pocket","Agent mode inside the apps: say what you want, and it plans and renders.",B+'creative-assistant/'],["Sogni Restore for iOS · 20 Apr","Four restoration modes, and old photos that come alive as video."],["Personas","Save the people in your life and put them in any render.",B+'personas/'],["EthCC[9], Cannes · 30 Mar to 2 Apr","Sogni in person at Europe's biggest Ethereum conference, with the Photobooth.",null,1]],
+  chips:[["157M+","Creations"],["89,564","Users"],["25%","Pool to Ambassadors"]]},
+ {m:"May",badge:"Flagship",title:"Storyboard to Video",media:{vid:'assets/tl26/may-storyboard.mp4',poster:'assets/tl26/may-storyboard.jpg'},
+  lede:"Frontier video joins the open-model network.",also:["GPT Image 2"],
+  items:[["Seedance 2.0 via BytePlus · 1 May","Our first frontier partner model: 9 image, 3 video and 3 audio references per 1080p video."],["Storyboard to video","16 references in, a finished film out, in Sogni Chat, Studio and Web.",B+'storyboards-that-move/'],["Sogni Chat Workflow contest","The community built its best chat workflows; Nemo took the win."],["Monthly Boost","400 free credits each month, enough for a first video."],["AWS Summit Singapore · 6 May","Two live AI photobooths: 6,000+ renders in a single day.",null,1]],
+  chips:[["16","Refs per storyboard"],["400","free credits a month"]]},
+ {m:"June",badge:"Ads",title:"One Photo, One Ad",media:{vid:'assets/tl26/jun-clouds.mp4',poster:'assets/tl26/jun-clouds.jpg'},
+  lede:"A product photo becomes our most-watched post, and the Photobooth heads to SuperAI Singapore.",also:["blog.sogni.ai launches"],
+  items:[["Product photo → video ad","1.09M views: our most-watched post of the year, made in Sogni Chat.",B+'storyboards-to-ad/'],["SuperAI Singapore · 10 to 11 Jun","Official co-sponsor: 6,600+ photos and 369 instant prints.",null,1],["Photobooth at Mandala Club","Our first permanent Photobooth, in Singapore.",null,1],["Unlimited Subscription Day · 30 Jun","Five new models for subscribers in a single day, ahead of the July launch."]],
+  chips:[["1.09M","views on one post"]]},
+ {m:"July",badge:"Unlimited",title:"Sogni Unlimited",media:{img:'assets/tl26/jul.jpg',ar:'16/10'},
+  lede:"One subscription for every open model. The people running the GPUs get paid from it.",also:["Krea 2 Identity Edit","Restore for Android · 31 Jul","Compare 16 models at once","Season 10 · 8M SOGNI"],
+  items:[["Sogni Unlimited goes live · 1 Jul","Web, iOS, macOS and Android at once. From $20 a month, 3-day free trial.","https://www.sogni.ai/pricing"],["Worker Subscription Revenue Share","51% of net subscription revenue to GPU operators.",B+'unlimited-compute-model/'],["Sogni Creative Agent Skill","Claude Code, Codex, Hermes and OpenClaw can now create.","https://www.sogni.ai/agent"],["One year of mainnet · 1 Jul","The Supernet marks its first anniversary on Base."],["Press launch · 14 Jul","“SOGNI UNLIMITED is now available!”: 28K views on X."]],
+  chips:[["$20","per month"],["51%","to workers"],["90,720","Users"]]},
+ {m:"August",badge:"Video Era",title:"MiniMax H3 Lands",media:{vid:'assets/tl26/aug.mp4',poster:'assets/tl26/aug.jpg'},
+  lede:"Open-weight video with sound, and a breakout month for Unlimited.",also:["Seedance 2.5","LTX 2.5","Wan 3 Enhanced","MiniMax Music 3","16K image upscaling","H3 LoRAs"],
+  items:[["MiniMax H3 · 4 Aug","Open-weight video with sound, live on community RTX 5090s the day after release.",B+'minimax-h3/'],["A breakout month for Unlimited","Strong growth, plus a clear fair-use usage page."],["Creative Agent + Remotion · 19 Aug","An agent that makes the clips and edits the whole ad.",B+'creative-agent-remotion/'],["Worker earnings dashboards · 24 Aug","GPU owners see estimated earnings and a monthly subscription breakdown per worker."]],
+  chips:[["1 day","from H3 release to live"],["51%","to workers"]]},
+ {m:"September",badge:"Worlds",title:"Images Become Places",media:{vid:'assets/tl26/sep.mp4',poster:'assets/tl26/sep.jpg'},
+  lede:"Images become places, H3 gets up to 6× faster, and workers get their first subscription payout.",also:["Photo to 3D","Voice cloning","Bring your own LoRA","GPT Image 2.5","DeepSeek V4 Flash on DGX Sparks"],
+  items:[["Sogni Worlds · 10 Sep","Click-through worlds you play, built by AI agents. Start with The Dream Thread.",B+'sogni-world/'],["FastH3 · 3 Sep","Up to 6× faster than standard H3 for 15-second clips at 768p.",B+'fasth3-minimax-h3/'],["First subscription payout · 16 Sep","July's Unlimited revenue share, paid automatically in USDC on Base. September's worker pool closed at $64,693.",B+'what-a-gpu-earns-on-sogni/'],["Multi-keyframe MiniMax H3 · 27 Sep","Pin up to 8 keyframes; lip sync holds through every cut.",B+'minimax-h3-keyframes/'],["Sogni Studio 9.0 · 29 Sep","Renders images and video on your own Mac."]],
+  chips:[["$64,693","worker pool, Sept"],["Up to 6×","faster with FastH3"],["1.37M","worker jobs, Season 10"]]},
+ {m:"October",badge:"Personas",title:"Real People, Real Worlds",media:{vid:'assets/tl26/oct.mp4',poster:'assets/tl26/oct.jpg'},
+  lede:"Characters that stay themselves, a world from the community, and an AI on the support desk.",also:["FLUX 3 Image Klein","World Builders Challenge · $600","Layout Composer","Clip Mixer: undo, split, H3","Enterprise API keys"],
+  items:[["Personas 2.0 · 22 Oct","Reusable characters with a look and a voice, in every video model. Real people too, with their consent.",B+'personas/'],["Sogni Meme World · 29 Oct","The first community-built Sogni World.","https://worlds.sogni.ai/"],["Neon Marlowe · 16 Oct","Sogni's first AI employee answers support 24/7 and handles about 90% of cases. Fully local, $0 a month.","https://www.linkedin.com/pulse/use-frontier-ai-build-local-operate-mauvis-ledford-uzp2c/"],["Season 12: 100% to stakers","All 8M SOGNI go to stakers. Unlimited is working."],["TOKEN2049 Singapore · 7 to 8 Oct","Sogni at the year's biggest crypto gathering, announced with a rap remix starring two co-founders.",B+'wan3-rap-video/',1]],
+  chips:[["24/7","AI support"],["100%","pool to stakers"],["23","places in The Dream Thread"]]},
+ {m:"November",badge:"Buy & Burn",title:"Frontier & Fire",media:{vid:'assets/tl26/nov.mp4',poster:'assets/tl26/nov.jpg'},
+  lede:"Buybacks begin, Sogni plugs into any AI assistant, and you can star in a famous move.",also:["Season 13 · 100% to stakers","12 GB GPUs can earn","Video upscaling to 4K","Seedream 5.5","GPT Image 2.6 GIFs","Seedance 2.5 Flash"],
+  items:[["SOGNI buy & burn · 14 Nov","Daily USDT buybacks, with burns on Base.","https://www.sogni.ai/token/burns"],["Sogni MCP · 5 Nov","Give your AI assistant a creative studio. No install.",B+'sogni-mcp/'],["Sogni Recast (beta) · 1 Nov","Pick a famous move, add your photo, and the clip plays back with you in it.","https://recast.sogni.ai/"],["Priority mode · 13 Nov","Unlimited members jump the queue. Workers earn 1.5× on Priority jobs."],["Public changelog + two-factor · 16 Nov","Every launch in one feed with email alerts, and two-factor sign-in for every account.","https://www.sogni.ai/changelog"]],
+  chips:[["14 Nov","First burn"],["1.5×","Priority earnings"]],theme:'orange'},
+ {m:"December",badge:"Finale",title:"45 Seconds, One Pass",media:{vid:'assets/tl26/dec.mp4',poster:'assets/tl26/dec.jpg'},
+  lede:"45-second films in one pass, and the year closes past 200 million creations.",also:["Seedance 2.6 in 4K","Krea 2 Edit V2","Face & clothing swap","Sogni Infinity patterns","Public OpenAPI 3.1","Spotlight"],
+  items:[["HappyWan (Wan 4.0) · 8 Dec","45-second video with sound in one pass, 70 references, frame-locked edits.",B+'happywan-alibaba-video-generation/'],["Video Control · 4 Dec","Restyle a clip and keep its motion: day into night, a new character or scene.",B+'minimax-h3-control/'],["Layers, voices and sound · 4 Dec","Split any image into editable layers and a PSD, direct 520 voices, score and dub video.",B+'ming-image-0-2-design/'],["Holiday videos in Recast · 22 Dec","Santa, Elf, Yeti or New Year, with your photos.","https://recast.sogni.ai/"]],
+  chips:[["45s","per generation"],["70","references"],["204M","creations"]]}
+];
+const THEMES={orange:{cb:'#4a2c18',cg:'rgba(255,122,26,.10)',cs:'rgba(255,122,26,.35)',bb:'#3a1d0a',bt:'#ffb067'}};
+const tl=document.getElementById('tl');
+tl.insertAdjacentHTML('beforeend',TL.map(t=>{
+  const th=t.theme?THEMES[t.theme]:null, st=th?`style="--cb:${th.cb};--cg:${th.cg};--cs:${th.cs};--bb:${th.bb};--bt:${th.bt}"`:'';
+  const shape={January:'16/10',August:'1152/658',October:'16/10'}[t.m]||'16/9';
+  const md=t.media.vid?`<video style="aspect-ratio:${shape}" muted loop playsinline preload="none" data-auto data-poster="${t.media.poster}" src="${t.media.vid}"></video>${t.media.silent?'':'<button class="snd" aria-label="Toggle sound" aria-pressed="false">🔇</button>'}`:`<img loading="lazy" src="${t.media.img}" alt="">`;
+  return `<div class="tm" id="${t.m.toLowerCase()}"><span class="dot"></span>
+   <div class="side"><div class="mm">${t.m.slice(0,3)}</div><div class="yy">2026</div></div>
+   <article class="card reveal" ${st}>
+    <div class="media${t.media.ar?' fix':''}"${t.media.ar?` style="aspect-ratio:${t.media.ar}"`:''}>${md}</div>
+    <div class="cb"><div class="top"><span class="mo">${t.m}</span><span class="yr">2026</span></div>
+     <h3>${t.title}</h3>
+     ${t.lede?`<p class="lede">${t.lede}</p>`:''}
+     <ul>${t.items.map(([h,p,l,ev])=>`<li>${CHK}<div><b>${ev?'<span class="evt">IRL</span>':''}${l?`<a href="${l}" target="_blank" rel="noopener">${h} ↗</a>`:h}</b><span>${p}</span></div></li>`).join('')}</ul>
+     ${t.also&&t.also.length?`<div class="also"><small>Also shipped</small>${t.also.map(a=>`<span>${a}</span>`).join('')}</div>`:''}
+     <div class="chips">${t.chips.map(([a,b])=>`<span class="chip"><b>${a}</b>${b}</span>`).join('')}</div>
+    </div></article></div>`}).join(''));
+
+/* rail fill + dots */
+const rail=document.getElementById('railfill');
+function onScroll(){const r=tl.getBoundingClientRect(),vh=innerHeight;const p=Math.min(1,Math.max(0,(vh*.6-r.top)/r.height));rail.style.height=(p*100)+'%';}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const tmo=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('in',e.isIntersecting||e.boundingClientRect.top<0)),{rootMargin:'-40% 0px -40% 0px'});
+document.querySelectorAll('.tm').forEach(el=>tmo.observe(el));
+
+/* videos: play when visible, sound toggle */
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const posters = new IntersectionObserver(entries=>{
+  for (const {target, isIntersecting} of entries) if(isIntersecting){
+    target.poster=target.dataset.poster;
+    posters.unobserve(target);
+  }
+},{rootMargin:'500px 0px'});
+document.querySelectorAll('video[data-poster]').forEach(v=>posters.observe(v));
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&e.intersectionRatio>=.25&&!reduced.matches&&!navigator.connection?.saveData){v.play().catch(()=>{})}else v.pause();}),{threshold:.25});
+document.querySelectorAll('video[data-auto]').forEach(v=>vio.observe(v));
+document.querySelectorAll('.snd').forEach(b=>b.onclick=e=>{e.preventDefault();const v=b.parentElement.querySelector('video');v.muted=!v.muted;b.setAttribute('aria-pressed',String(!v.muted));b.textContent=v.muted?'🔇':'🔊';if(!v.muted)v.play().catch(()=>{});});
+
+/* marquee */
+const M1=["MiniMax H3","FastH3 Turbo","H3 Prism","H3 Control","Krea 2 Turbo","Krea 2 Identity Edit","FLUX 3 Image Klein","Z-Image Turbo","Qwen Image 2512","Dark Beast","MOSS-Image","LTX 2.5","Wan 3","MiniMax Music 3","Qwen3.6 35B","DeepSeek V4 Flash","Pixal3D","SAM 3.1","BiRefNet","RelayVSR"];
+const M2=[["HappyWan",1],["HappyWan Prime",1],["Seedance 2.6",1],["Seedance 2.5",1],["Seedance 2.5 Flash",1],["Seedream 5.5",1],["GPT Image 2.6",1],["HappyHorse 1.1",1],["Seed TTS 3.0",1],["Seed Audio 1.5",1],["Ming Image 0.2",1],["Qwen3-TTS"],["ACE-Step 1.5 XL"],["RTX VSR 16K"],["Kandinsky ImageSR 2.0"],["Chroma"],["Flux.2"],["FlashVSR"]];
+const mq=(id,a)=>{const h=a.map(x=>Array.isArray(x)?`<span class="${x[1]?'p':''}">${x[0]}</span>`:`<span>${x}</span>`).join('');document.getElementById(id).innerHTML=matchMedia('(prefers-reduced-motion: reduce)').matches?h:h+h;};
+mq('mq1',M1);mq('mq2',M2);
+
+const fmt=n=>n.toLocaleString('en-US');
+
+/* reveal + count-ups */
+function countUp(el){const to=+el.dataset.to,dec=+(el.dataset.dec||0),suf=el.dataset.suf||'',d=reduced.matches?1:1200,t0=performance.now();const st=t=>{const p=Math.min(1,(t-t0)/d),v=to*(1-Math.pow(1-p,3));el.textContent=(el.dataset.int?fmt(Math.round(v)):dec?v.toFixed(dec):fmt(Math.round(v)))+suf;if(p<1)requestAnimationFrame(st);};requestAnimationFrame(st);}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-to]').forEach(countUp);io.unobserve(e.target);}),{threshold:0});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+</script>
+<script src="recap.js?v=20261223-4"></script>
+</body>
+</html>
